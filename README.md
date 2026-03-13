@@ -1,16 +1,65 @@
-# mini_katalog
+# Mini Katalog Uygulaması
 
-A new Flutter project.
+Bu proje Flutter kullanılarak geliştirilmiş basit bir mobil katalog uygulamasıdır.
+Uygulama içerisinde ürünler bir katalog şeklinde listelenir ve kullanıcı seçtiği ürünün detaylarını görüntüleyebilir. Ayrıca ürünler sepete eklenebilir ve sepet sayfasında görüntülenebilir.
 
-## Getting Started
+## Proje Adı
 
-This project is a starting point for a Flutter application.
+Mini Katalog Flutter Uygulaması
 
-A few resources to get you started if this is your first Flutter project:
+## Kısa Açıklama
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Bu uygulama Flutter ile geliştirilen bir katalog uygulamasıdır. Uygulamada ürünler API üzerinden çekilerek GridView yapısı ile listelenmektedir. Kullanıcılar ürün detaylarını görüntüleyebilir ve ürünleri sepete ekleyebilir. Sepet sayfasında eklenen ürünler ve toplam fiyat bilgisi gösterilmektedir.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kullanılan Teknolojiler
+
+* Flutter
+* Dart
+* HTTP API
+* Material UI
+
+## Flutter Sürümü
+
+Flutter 3.24.3 (Stable Channel)
+Dart 3.5.3
+DevTools 2.37.3
+
+## Proje Özellikleri
+
+* Ana sayfada ürün listesi
+* GridView ile kart tabanlı tasarım
+* Ürün detay sayfası
+* Navigator ile sayfa geçişleri
+* Route Arguments kullanımı
+* API üzerinden veri çekme
+* Sepete ürün ekleme
+* Sepet sayfası
+* Toplam fiyat hesaplama
+
+## Projeyi Çalıştırma Adımları
+
+1. Projeyi bilgisayarınıza klonlayın
+
+git clone https://github.com/magyo19/mini-katalog-flutter.git
+
+2. Proje klasörüne girin
+
+cd mini-katalog-flutter
+
+3. Gerekli paketleri yükleyin
+
+flutter pub get
+
+4. Uygulamayı çalıştırın
+
+flutter run
+
+## Proje Yapısı
+
+lib/
+main.dart
+
+assets/
+banner.png
+
+pubspec.yaml
